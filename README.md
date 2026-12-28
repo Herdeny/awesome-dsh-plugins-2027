@@ -433,6 +433,7 @@
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) - 有界、分层、审批门控、可审计的跨会话记忆 (⭐97) 🛡️QC:70 🟢 · `插件`
 - [Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) - 跨会话记忆插件：七层 SQLite 记忆库（灵魂/用户/项目/事实/课程/话题/规则）+ BM25 检索 (⭐337) · `插件`
 - [Qinling-Melon-Farmers/dsh-memoir](https://github.com/Qinling-Melon-Farmers/dsh-memoir) - DSH 本地优先跨会话项目记忆：零内置运行时依赖、有界 Hot Memory、BM25 召回/缓存、来源溯源与双语 Web GUI (⭐24) · `插件`
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) - 在本机保存跨会话记忆，保留每条记忆的原文与历史版本 (⭐88) · `插件`
 - [quqxui/dsh-memgas](https://github.com/quqxui/dsh-memgas) - 长期记忆插件：四通道检索融合 + 记忆演化闭环，记忆构建与检索方法来自 ICLR 2026 论文 MemGAS (⭐23) · `插件`
 - [seriousz158/dsh-memory](https://github.com/seriousz158/dsh-memory) - 本地 Git 长期记忆插件：记忆存于本地 Git 仓库，设置页双确认清除，含空闲会话同步器与路径安全防护 (⭐184) · `插件`
 - [shiyan688/dsh-attune](https://github.com/shiyan688/dsh-attune) - 调用 DSH 已配置的模型生成情境小测试，将答题结果整理为可编辑、可删除的偏好，用户确认后才用于后续模型请求 (⭐1) · `插件`
