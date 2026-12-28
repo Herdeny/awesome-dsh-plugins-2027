@@ -1,5 +1,12 @@
 [
   {
+    "repo": "Big-Dao/dsh-plugin-wsl-env",
+    "added_on": "2026-12-29",
+    "commit": "43c3dcd0daab190f5d1f451838063a95f3e07e6c",
+    "zh": "让 Windows 桌面端会话在 WSL 2 发行版内运行并沙箱执行受限命令",
+    "en": "Run Windows desktop sessions inside a WSL 2 distro with sandboxed restricted commands"
+  },
+  {
     "repo": "maci0/dsh-alias",
     "added_on": "2026-11-25",
     "commit": "655dcfd16944e7bf34011dfd40d885b2640e1510",

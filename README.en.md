@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-28](https://img.shields.io/badge/last--updated-2026--12--28-brightgreen.svg)
-![Projects: 377](https://img.shields.io/badge/projects-377-orange.svg)
+![Last updated: 2026-12-29](https://img.shields.io/badge/last--updated-2026--12--29-brightgreen.svg)
+![Projects: 378](https://img.shields.io/badge/projects-378-orange.svg)
 
 <!-- catalog-summary:start -->
-**377 projects**: 346 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**378 projects**: 347 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/43c3dcd0daab190f5d1f451838063a95f3e07e6c) | [Big-Dao/dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) | Run Windows desktop sessions inside a WSL 2 distro with sandboxed restricted commands |
 | [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | Remember, restore and adjust Windows desktop window size |
 | [2026-12-27](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c2393fe6e66e6ebb0789c690e0b19708dd5ba804) | [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) | Filter, search and reorder sidebar workspaces |
 | [2026-12-26](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/41f4eb14f332245153140850de6cf5da7740ba29) | [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) | Preview Markdown files as interactive mind maps |
 | [2026-12-25](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e9743bc381c4f1ba895235e59b905e77038ab222) | [zmq6931/dsh-chat-font-zoom-ad](https://github.com/zmq6931/dsh-chat-font-zoom-ad) | Adjust conversation and draft font sizes with composer controls |
 | [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | Connect Cloud.ru and GigaChat model services |
-| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6c4bbf00daaf1080bab78d6ff7f931a52b8567e2) | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | Use BullModel gateway and compare public pricing |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
@@ -97,6 +97,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [1692775560/dsh-Mimir-Academic-research](https://github.com/1692775560/dsh-Mimir-Academic-research) - Mimir all-in-one academic research workbench: LaTeX live-compile, arXiv paper management, experiment tracking, metric charts and GPU-server SSH task orchestration (⭐223) · `Plugin`
 - [a735624258/dsh-skill-picker](https://github.com/a735624258/dsh-skill-picker) - WorkBuddy-style skill picker for DeepSeek Harness: pick a skill in the composer and insert the official /skill-name gesture with your message (⭐26) · `Plugin`
 - [akira399/dsh-godot-skill](https://github.com/akira399/dsh-godot-skill) - Godot Engine 4.x full-stack game-development skill plugin that registers the godot-4-development skill at runtime (⭐23) · `Mixed`
+- [Big-Dao/dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Run a Windows DeepSeek Harness session inside a WSL 2 distro: POSIX login shell, direct ext4 file access, GUI terminal opened inside the distro, and restricted commands sandboxed with bubblewrap plus a systemd user scope (⭐28) · `Plugin`
 - [chenqianyu486-sys/dsh-zju-lecture-note](https://github.com/chenqianyu486-sys/dsh-zju-lecture-note) - Turn ZJU Classroom captions into Markdown study notes and optionally render PDFs with Typst. Requires Python 3.9+ and a model for note generation, with ZJU sign-in for restricted courses (⭐5) · `Plugin`
 - [christopherarter/superpowers-reasonix](https://github.com/christopherarter/superpowers-reasonix) - Superpowers skill port to the Reasonix coding harness (DeepSeek-native terminal agent, DSH-ecosystem ready) (⭐94) · `Skill`
 - [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) - Modern, flexibly embeddable task panel supporting Codex and DeepSeek Harness (⭐3419) · `Tool`
@@ -556,7 +557,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 346 main-catalog projects, **82 have historical scores (23.7%)** and 264 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 347 main-catalog projects, **82 have historical scores (23.6%)** and 265 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
