@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-29](https://img.shields.io/badge/last--updated-2026--12--29-brightgreen.svg)
-![Projects: 378](https://img.shields.io/badge/projects-378-orange.svg)
+![Projects: 379](https://img.shields.io/badge/projects-379-orange.svg)
 
 <!-- catalog-summary:start -->
-**378 projects**: 346 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**379 projects**: 347 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -433,7 +433,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) - Bounded, layered, approval-gated, auditable cross-session memory (⭐97) 🛡️QC:70 🟢 · `Plugin`
 - [Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) - Cross-session memory plugin: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules) with BM25 retrieval (⭐337) · `Plugin`
 - [Qinling-Melon-Farmers/dsh-memoir](https://github.com/Qinling-Melon-Farmers/dsh-memoir) - Local-first cross-session project memory for DSH: zero bundled runtime deps, bounded Hot Memory, BM25 recall/cache, provenance and a bilingual Web GUI (⭐24) · `Plugin`
-- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) - Store memories across sessions on your computer with the original quotes and earlier versions (⭐88) · `Plugin`
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) - Cross-session memory plugin: automatically captures user messages and completed assistant replies and sends them in the background to a QuoteMem service you configure, keeping source quotes and earlier versions; your configured model provider (cloud by default) processes the text and may charge (⭐90) · `Plugin`
 - [quqxui/dsh-memgas](https://github.com/quqxui/dsh-memgas) - Long-term memory plugin: four-channel retrieval fusion plus a memory-evolution loop, with construction and retrieval methods from the ICLR 2026 MemGAS paper (⭐23) · `Plugin`
 - [seriousz158/dsh-memory](https://github.com/seriousz158/dsh-memory) - Local Git-backed long-term memory: memories stored in a local Git repo, double-confirmation clear in settings, optional idle-session synchronizer and path-safety guards (⭐184) · `Plugin`
 - [shiyan688/dsh-attune](https://github.com/shiyan688/dsh-attune) - Use the configured DSH model to generate situational quizzes and turn answers into editable, removable preferences that apply to future model requests after user confirmation (⭐1) · `Plugin`
@@ -558,7 +558,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 346 main-catalog projects, **82 have historical scores (23.7%)** and 264 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 347 main-catalog projects, **82 have historical scores (23.6%)** and 265 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
