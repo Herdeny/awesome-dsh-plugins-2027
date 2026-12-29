@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-28](https://img.shields.io/badge/last--updated-2026--12--28-brightgreen.svg)
-![Projects: 377](https://img.shields.io/badge/projects-377-orange.svg)
+![Last updated: 2026-12-29](https://img.shields.io/badge/last--updated-2026--12--29-brightgreen.svg)
+![Projects: 378](https://img.shields.io/badge/projects-378-orange.svg)
 
 <!-- catalog-summary:start -->
-**377 projects**: 346 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**378 projects**: 346 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -521,6 +521,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 - [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) - Modern desktop solution for the DSH plugin ecosystem (⭐34112) · `Client`
 - [cocode-agency/cocode](https://github.com/cocode-agency/cocode) - Best ready-to-run DeepSeek Harness distribution: DSH desktop GUI, terminal TUI, and harness integration (⭐152) · `Client`
 - [crafter-station/petdex](https://github.com/crafter-station/petdex) - A public gallery of animated pets for Codex, Claude Code, DSH and more (⭐3842) · `Resource`
+- [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) - Standalone offline session analyzer (not a plugin): open the HTML in a browser and import DSH session ZIP/JSONL to measure task time, tokens and estimated costs, inspect retries, repeated operations and rework; no API key, actual charges depend on the bill (⭐0) · `Tool`
 - [devin-axis/ipollowork](https://github.com/devin-axis/ipollowork) - Next-generation AI workspace with a self-evolving agent runtime (⭐7316) · `Framework`
 - [Electricitysheep/dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) - In-depth DeepSeek Harness handbook: install, plugin dev, perf tuning and measured case studies (EN + CN) (⭐692) · `Resource`
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) - DeepSeek-native AI coding agent for your terminal, engineered around prefix-cache stability; DSH-ready (⭐36005) · `Framework`
@@ -556,7 +557,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 346 main-catalog projects, **82 have historical scores (23.7%)** and 264 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 346 main-catalog projects, **82 have historical scores (23.7%)** and 264 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
