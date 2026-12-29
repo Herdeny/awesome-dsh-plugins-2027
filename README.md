@@ -38,11 +38,11 @@
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
 | [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/2a8804558abadde87c122f74e070bcc390586fd5) | [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) | 离线分析 DSH 任务用时、Token、估算费用与重复操作 |
+| [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/7576fae5dd55d25b8371995945c53080a1c178f2) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | 自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务 |
 | [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | 记忆、恢复并调整 Windows 桌面窗口尺寸 |
 | [2026-12-27](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c2393fe6e66e6ebb0789c690e0b19708dd5ba804) | [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) | 按工作区筛选、搜索和排序侧栏会话 |
 | [2026-12-26](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/41f4eb14f332245153140850de6cf5da7740ba29) | [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) | 将 Markdown 文件预览为交互式思维导图 |
 | [2026-12-25](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e9743bc381c4f1ba895235e59b905e77038ab222) | [zmq6931/dsh-chat-font-zoom-ad](https://github.com/zmq6931/dsh-chat-font-zoom-ad) | 输入栏 A−/A+ 调整聊天正文与草稿字号 |
-| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | 接入 Cloud.ru 与 GigaChat 模型服务 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
