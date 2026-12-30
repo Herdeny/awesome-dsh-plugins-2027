@@ -502,5 +502,12 @@
     "commit": "2a8804558abadde87c122f74e070bcc390586fd5",
     "zh": "离线分析 DSH 任务用时、Token、估算费用与重复操作",
     "en": "Analyze DSH task time, tokens, estimated costs and repeated operations offline"
+  },
+  {
+    "repo": "QuoteMem/QuoteMem",
+    "added_on": "2026-12-29",
+    "commit": "7576fae5dd55d25b8371995945c53080a1c178f2",
+    "zh": "自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务",
+    "en": "Capture chats and recall memories with their source quotes through a configured QuoteMem service"
   }
 ]

@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-29](https://img.shields.io/badge/last--updated-2026--12--29-brightgreen.svg)
-![Projects: 378](https://img.shields.io/badge/projects-378-orange.svg)
+![Projects: 379](https://img.shields.io/badge/projects-379-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **378 个项目**：主目录 346 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **379 个项目**：主目录 347 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -38,11 +38,11 @@
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
 | [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/2a8804558abadde87c122f74e070bcc390586fd5) | [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) | 离线分析 DSH 任务用时、Token、估算费用与重复操作 |
+| [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/7576fae5dd55d25b8371995945c53080a1c178f2) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | 自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务 |
 | [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | 记忆、恢复并调整 Windows 桌面窗口尺寸 |
 | [2026-12-27](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c2393fe6e66e6ebb0789c690e0b19708dd5ba804) | [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) | 按工作区筛选、搜索和排序侧栏会话 |
 | [2026-12-26](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/41f4eb14f332245153140850de6cf5da7740ba29) | [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) | 将 Markdown 文件预览为交互式思维导图 |
 | [2026-12-25](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e9743bc381c4f1ba895235e59b905e77038ab222) | [zmq6931/dsh-chat-font-zoom-ad](https://github.com/zmq6931/dsh-chat-font-zoom-ad) | 输入栏 A−/A+ 调整聊天正文与草稿字号 |
-| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | 接入 Cloud.ru 与 GigaChat 模型服务 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
@@ -433,6 +433,7 @@
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) - 有界、分层、审批门控、可审计的跨会话记忆 (⭐97) 🛡️QC:70 🟢 · `插件`
 - [Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) - 跨会话记忆插件：七层 SQLite 记忆库（灵魂/用户/项目/事实/课程/话题/规则）+ BM25 检索 (⭐337) · `插件`
 - [Qinling-Melon-Farmers/dsh-memoir](https://github.com/Qinling-Melon-Farmers/dsh-memoir) - DSH 本地优先跨会话项目记忆：零内置运行时依赖、有界 Hot Memory、BM25 召回/缓存、来源溯源与双语 Web GUI (⭐24) · `插件`
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) - 跨会话记忆插件：自动采集用户消息与已完成的助手回复，在后台发给需自行配置的 QuoteMem 服务，保留每条记忆的原文与历史版本；文本由所配置的模型供应商处理（默认使用云端模型），可能产生费用 (⭐90) · `插件`
 - [quqxui/dsh-memgas](https://github.com/quqxui/dsh-memgas) - 长期记忆插件：四通道检索融合 + 记忆演化闭环，记忆构建与检索方法来自 ICLR 2026 论文 MemGAS (⭐23) · `插件`
 - [seriousz158/dsh-memory](https://github.com/seriousz158/dsh-memory) - 本地 Git 长期记忆插件：记忆存于本地 Git 仓库，设置页双确认清除，含空闲会话同步器与路径安全防护 (⭐184) · `插件`
 - [shiyan688/dsh-attune](https://github.com/shiyan688/dsh-attune) - 调用 DSH 已配置的模型生成情境小测试，将答题结果整理为可编辑、可删除的偏好，用户确认后才用于后续模型请求 (⭐1) · `插件`
@@ -557,7 +558,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 346 个项目中，**82 个有历史评分记录（23.7%）**，264 个未标注评分；32 个生态资源不计入此覆盖率。
+主目录 347 个项目中，**82 个有历史评分记录（23.6%）**，265 个未标注评分；32 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
