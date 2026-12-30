@@ -505,8 +505,8 @@
   },
   {
     "repo": "QuoteMem/QuoteMem",
-    "added_on": "2026-12-29",
-    "commit": "7576fae5dd55d25b8371995945c53080a1c178f2",
+    "added_on": "2026-12-30",
+    "commit": "6260b1696212a9eb9b590fb6f2b929cb41ac1ff7",
     "zh": "自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务",
     "en": "Capture chats and recall memories with their source quotes through a configured QuoteMem service"
   }

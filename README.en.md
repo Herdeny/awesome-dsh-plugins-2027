@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-29](https://img.shields.io/badge/last--updated-2026--12--29-brightgreen.svg)
-![Projects: 379](https://img.shields.io/badge/projects-379-orange.svg)
+![Last updated: 2026-12-30](https://img.shields.io/badge/last--updated-2026--12--30-brightgreen.svg)
+![Projects: 380](https://img.shields.io/badge/projects-380-orange.svg)
 
 <!-- catalog-summary:start -->
-**379 projects**: 347 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**380 projects**: 348 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -37,8 +37,8 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2026-12-30](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6260b1696212a9eb9b590fb6f2b929cb41ac1ff7) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | Capture chats and recall memories with their source quotes through a configured QuoteMem service |
 | [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/2a8804558abadde87c122f74e070bcc390586fd5) | [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) | Analyze DSH task time, tokens, estimated costs and repeated operations offline |
-| [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/7576fae5dd55d25b8371995945c53080a1c178f2) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | Capture chats and recall memories with their source quotes through a configured QuoteMem service |
 | [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | Remember, restore and adjust Windows desktop window size |
 | [2026-12-27](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c2393fe6e66e6ebb0789c690e0b19708dd5ba804) | [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) | Filter, search and reorder sidebar workspaces |
 | [2026-12-26](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/41f4eb14f332245153140850de6cf5da7740ba29) | [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) | Preview Markdown files as interactive mind maps |
@@ -100,6 +100,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [chenqianyu486-sys/dsh-zju-lecture-note](https://github.com/chenqianyu486-sys/dsh-zju-lecture-note) - Turn ZJU Classroom captions into Markdown study notes and optionally render PDFs with Typst. Requires Python 3.9+ and a model for note generation, with ZJU sign-in for restricted courses (⭐5) · `Plugin`
 - [christopherarter/superpowers-reasonix](https://github.com/christopherarter/superpowers-reasonix) - Superpowers skill port to the Reasonix coding harness (DeepSeek-native terminal agent, DSH-ecosystem ready) (⭐94) · `Skill`
 - [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) - Modern, flexibly embeddable task panel supporting Codex and DeepSeek Harness (⭐3419) · `Tool`
+- [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) - WhaleTrace: read current plugin inventory and runtime states, analyze imported toggle/startup logs and compare runs offline, and export redacted reports; beta.5 declares DSH 0.3.0-rc.4 / 0.4.0-rc.1 support (⭐10) · `Plugin`
 - [DCspirit-23/DSH-inspired-Code-Simplification-Skill](https://github.com/DCspirit-23/DSH-inspired-Code-Simplification-Skill) - Codex skill adapted from DSH's official dsh-find-simplifications: find and apply code-simplification opportunities (⭐28) · `Skill`
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - Official DeepSeek Harness repo, the "everything is a plugin" framework (⭐266362) · `Framework`
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) - The complete reverse-skill (85 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin: reverse engineering, authorized pentesting and security research skill pack (⭐118) · `Mixed`
@@ -558,7 +559,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 347 main-catalog projects, **82 have historical scores (23.6%)** and 265 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 348 main-catalog projects, **82 have historical scores (23.6%)** and 266 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
