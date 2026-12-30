@@ -509,5 +509,12 @@
     "commit": "6260b1696212a9eb9b590fb6f2b929cb41ac1ff7",
     "zh": "自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务",
     "en": "Capture chats and recall memories with their source quotes through a configured QuoteMem service"
+  },
+  {
+    "repo": "Darvinini-Xray/dsh-whale-trace",
+    "added_on": "2026-12-30",
+    "commit": "7a482473fea62e16099d36fd4edd3811aa7f9d30",
+    "zh": "离线诊断插件运行状态、开关日志与启动差异",
+    "en": "Check plugin state, toggle logs and startup changes offline"
   }
 ]
