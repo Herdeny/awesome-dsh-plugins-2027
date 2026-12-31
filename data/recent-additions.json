@@ -516,5 +516,12 @@
     "commit": "7a482473fea62e16099d36fd4edd3811aa7f9d30",
     "zh": "离线诊断插件运行状态、开关日志与启动差异",
     "en": "Check plugin state, toggle logs and startup changes offline"
+  },
+  {
+    "repo": "LobotomyCorporation/dsh-token-bar",
+    "added_on": "2026-12-31",
+    "commit": "138238ee62b35a0616fc04eba49157e5f3d06c87",
+    "zh": "可视化已完成回合的 Token 用量构成",
+    "en": "Visualize token usage breakdown for completed turns"
   }
 ]
