@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-30](https://img.shields.io/badge/last--updated-2026--12--30-brightgreen.svg)
-![Projects: 380](https://img.shields.io/badge/projects-380-orange.svg)
+![Last updated: 2026-12-31](https://img.shields.io/badge/last--updated-2026--12--31-brightgreen.svg)
+![Projects: 381](https://img.shields.io/badge/projects-381-orange.svg)
 
 <!-- catalog-summary:start -->
-**380 projects**: 348 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**381 projects**: 349 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -297,6 +297,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) - Session cost meter: session/daily cost, budget and history (⭐257) · `Plugin`
 - [kenz1117/dsh-ui-usage-billing](https://github.com/kenz1117/dsh-ui-usage-billing) - Usage billing dashboard plugin for DSH: sidebar cost metrics, real usage aggregated from session logs, multi-provider pricing catalog (⭐35) · `Plugin`
 - [lninghaha/dsh-coding-subscription-oauth](https://github.com/lninghaha/dsh-coding-subscription-oauth) - OAuth bridge that brings coding subscriptions (SuperGrok / Grok Build, ChatGPT Plus and more) into DSH (⭐23) · `Plugin`
+- [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) - DSH Web per-turn token strip in completed replies: uncached input, cache reads and output shares from existing host data without extra model calls; replies within one turn share the same usage (⭐1) · `Plugin`
 - [Mars-Sea/dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) - Unofficial DeepSeek Harness LLM provider plugin for Command Code: live model catalog, reasoning-effort support and a Models-page card; ported from pi-commandcode-provider (⭐445) · `Plugin`
 - [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) - A whale-girl widget in the DSH corner that watches your DeepSeek balance: draggable, snap-able, animated counter (⭐1811) · `Plugin`
 - [MosCloud/dsh-provider-show](https://github.com/MosCloud/dsh-provider-show) - Show the provider name beside the composer model information, deferring to providers already presented by another plugin (⭐0) · `Plugin`
@@ -559,7 +560,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 348 main-catalog projects, **82 have historical scores (23.6%)** and 266 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 349 main-catalog projects, **82 have historical scores (23.5%)** and 267 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

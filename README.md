@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-30](https://img.shields.io/badge/last--updated-2026--12--30-brightgreen.svg)
-![Projects: 380](https://img.shields.io/badge/projects-380-orange.svg)
+![Last updated: 2026-12-31](https://img.shields.io/badge/last--updated-2026--12--31-brightgreen.svg)
+![Projects: 381](https://img.shields.io/badge/projects-381-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **380 个项目**：主目录 348 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **381 个项目**：主目录 349 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -297,6 +297,7 @@
 - [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) - 会话成本计量插件：会话/每日花费、预算与历史记录 (⭐257) · `插件`
 - [kenz1117/dsh-ui-usage-billing](https://github.com/kenz1117/dsh-ui-usage-billing) - DSH 用量计费仪表盘插件：侧边栏成本指标、从会话日志聚合真实用量、内置多提供商价目表 (⭐35) · `插件`
 - [lninghaha/dsh-coding-subscription-oauth](https://github.com/lninghaha/dsh-coding-subscription-oauth) - 把 SuperGrok / Grok Build、ChatGPT Plus 等编程订阅通过 OAuth 接入 DSH (⭐23) · `插件`
+- [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) - DSH Web 回合级 Token 用量条：在已完成回复的操作栏显示未缓存输入、缓存读取和输出的占比，读取宿主已有统计，不额外请求模型；同一回合多条回复共用该回合用量 (⭐1) · `插件`
 - [Mars-Sea/dsh-commandcode-provider](https://github.com/Mars-Sea/dsh-commandcode-provider) - 非官方 Command Code LLM 提供商插件：实时模型目录、推理档位支持与 Models 页卡片，移植自 pi-commandcode-provider (⭐445) · `插件`
 - [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) - 住在 DSH 界面右下角的小鲸鱼娘余额监视器：拖拽吸附、数字滚动动画，随界面自动启用 (⭐1811) · `插件`
 - [MosCloud/dsh-provider-show](https://github.com/MosCloud/dsh-provider-show) - 在输入框模型信息旁显示供应商名称，对已有插件接管显示的供应商自动让位 (⭐0) · `插件`
@@ -559,7 +560,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 348 个项目中，**82 个有历史评分记录（23.6%）**，266 个未标注评分；32 个生态资源不计入此覆盖率。
+主目录 349 个项目中，**82 个有历史评分记录（23.5%）**，267 个未标注评分；32 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
