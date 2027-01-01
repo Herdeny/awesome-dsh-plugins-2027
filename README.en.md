@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-31](https://img.shields.io/badge/last--updated-2026--12--31-brightgreen.svg)
-![Projects: 381](https://img.shields.io/badge/projects-381-orange.svg)
+![Last updated: 2027-01-01](https://img.shields.io/badge/last--updated-2027--01--01-brightgreen.svg)
+![Projects: 382](https://img.shields.io/badge/projects-382-orange.svg)
 
 <!-- catalog-summary:start -->
-**381 projects**: 349 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**382 projects**: 350 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -190,6 +190,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 
 - [01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) - Rotates the DSH Web status line through 1063 meme phrases: typewriter, rainbow gradient, danmaku, 12 theme packs, all editable from the settings page (⭐77) 🛡️QC:78 🟢 · `Plugin`
 - [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) - Filter sidebar sessions by one or several workspaces, search names/paths, display activity and drag to reorder (syncs host order); a single selection becomes the default for new sessions. npm install; uses internal DSH client UI and session interfaces (⭐1) · `Plugin`
+- [439436269-ctrl/dsh-obsidian-todos](https://github.com/439436269-ctrl/dsh-obsidian-todos) - Sidebar Eisenhower matrix for active tasks, due dates and next steps in 50-待办/待办事项 of a configured Obsidian vault; reads on open or refresh without editing notes. Requires vaultRoot, DSH ^0.4.0-rc.1 and Node ≥22 (⭐0) · `Plugin`
 - [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) - Agent-project workbench for DeepSeek Harness: sidebar app drawer, dockable split workspace and a live control room watching every project (⭐512) · `Plugin`
 - [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) - Find interactive projects in chat, try them in the DSH sidebar and draft a variation with credit to the original creator (⭐1) · `Plugin`
 - [buhuikongpan/dsh-pluginmanager](https://github.com/buhuikongpan/dsh-pluginmanager) - Layered plugin manager for DSH (⭐9) 🛡️QC:61 🟡 · `Plugin`
@@ -560,7 +561,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 349 main-catalog projects, **82 have historical scores (23.5%)** and 267 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 350 main-catalog projects, **82 have historical scores (23.4%)** and 268 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-31](https://img.shields.io/badge/last--updated-2026--12--31-brightgreen.svg)
-![Projects: 381](https://img.shields.io/badge/projects-381-orange.svg)
+![Last updated: 2027-01-01](https://img.shields.io/badge/last--updated-2027--01--01-brightgreen.svg)
+![Projects: 382](https://img.shields.io/badge/projects-382-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **381 个项目**：主目录 349 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **382 个项目**：主目录 350 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -190,6 +190,7 @@
 
 - [01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) - 把 DSH Web 状态行换成 1063 条梗：打字机 + 炫彩渐变 + 弹幕 + 12 个主题词库包，设置页可视化编辑 (⭐77) 🛡️QC:78 🟢 · `插件`
 - [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) - 侧栏按工作区单选或多选筛选会话，支持名称/路径搜索、状态提示及拖动排序（同步宿主顺序）；唯一选中时设为新会话默认工作区。npm 安装，依赖 DSH 客户端内部界面和会话接口 (⭐1) · `插件`
+- [439436269-ctrl/dsh-obsidian-todos](https://github.com/439436269-ctrl/dsh-obsidian-todos) - 在侧栏以四象限展示指定 Obsidian 库 50-待办/待办事项 目录中的活跃任务、截止日和下一步，仅在打开或刷新时读取，不修改笔记；需配置 vaultRoot、DSH ^0.4.0-rc.1 与 Node ≥22 (⭐0) · `插件`
 - [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) - Agent 项目工作台：侧边栏应用抽屉 + 可停靠分屏工作区 + 实时监控所有项目的控制室 (⭐512) · `插件`
 - [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) - 在对话中搜索互动作品，在 DSH 侧边栏试玩并起草带原作署名的改编提示词 (⭐1) · `插件`
 - [buhuikongpan/dsh-pluginmanager](https://github.com/buhuikongpan/dsh-pluginmanager) - 面向 DSH 的分层插件管理器 (⭐9) 🛡️QC:61 🟡 · `插件`
@@ -560,7 +561,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 349 个项目中，**82 个有历史评分记录（23.5%）**，267 个未标注评分；32 个生态资源不计入此覆盖率。
+主目录 350 个项目中，**82 个有历史评分记录（23.4%）**，268 个未标注评分；32 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
