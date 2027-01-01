@@ -523,5 +523,12 @@
     "commit": "138238ee62b35a0616fc04eba49157e5f3d06c87",
     "zh": "可视化已完成回合的 Token 用量构成",
     "en": "Visualize token usage breakdown for completed turns"
+  },
+  {
+    "repo": "439436269-ctrl/dsh-obsidian-todos",
+    "added_on": "2027-01-01",
+    "commit": "04f7d603a3aedacf307e6bd4cbb53f274095ad26",
+    "zh": "只读展示 Obsidian 活跃待办四象限",
+    "en": "View active Obsidian tasks in a read-only Eisenhower matrix"
   }
 ]
