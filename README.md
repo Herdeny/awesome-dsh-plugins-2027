@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2027-01-02](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c339b3724ba4685403465290f4fa8514ac579495) | [Stijnus/dsh-workspace-status](https://github.com/Stijnus/dsh-workspace-status) | 侧栏会话状态分区、工作区徽标与可配置通知 |
 | [2027-01-01](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/04f7d603a3aedacf307e6bd4cbb53f274095ad26) | [439436269-ctrl/dsh-obsidian-todos](https://github.com/439436269-ctrl/dsh-obsidian-todos) | 只读展示 Obsidian 活跃待办四象限 |
 | [2026-12-31](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/138238ee62b35a0616fc04eba49157e5f3d06c87) | [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) | 可视化已完成回合的 Token 用量构成 |
 | [2026-12-30](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6260b1696212a9eb9b590fb6f2b929cb41ac1ff7) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | 自动保存对话并召回附原文的记忆，需配置 QuoteMem 服务 |
 | [2026-12-30](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/7a482473fea62e16099d36fd4edd3811aa7f9d30) | [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) | 离线诊断插件运行状态、开关日志与启动差异 |
 | [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/2a8804558abadde87c122f74e070bcc390586fd5) | [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) | 离线分析 DSH 任务用时、Token、估算费用与重复操作 |
-| [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | 记忆、恢复并调整 Windows 桌面窗口尺寸 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

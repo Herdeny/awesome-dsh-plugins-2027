@@ -530,5 +530,12 @@
     "commit": "04f7d603a3aedacf307e6bd4cbb53f274095ad26",
     "zh": "只读展示 Obsidian 活跃待办四象限",
     "en": "View active Obsidian tasks in a read-only Eisenhower matrix"
+  },
+  {
+    "repo": "Stijnus/dsh-workspace-status",
+    "added_on": "2027-01-02",
+    "commit": "c339b3724ba4685403465290f4fa8514ac579495",
+    "zh": "侧栏会话状态分区、工作区徽标与可配置通知",
+    "en": "Sidebar session status rails, workspace badges and configurable notifications"
   }
 ]

@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2027-01-02](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/c339b3724ba4685403465290f4fa8514ac579495) | [Stijnus/dsh-workspace-status](https://github.com/Stijnus/dsh-workspace-status) | Sidebar session status rails, workspace badges and configurable notifications |
 | [2027-01-01](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/04f7d603a3aedacf307e6bd4cbb53f274095ad26) | [439436269-ctrl/dsh-obsidian-todos](https://github.com/439436269-ctrl/dsh-obsidian-todos) | View active Obsidian tasks in a read-only Eisenhower matrix |
 | [2026-12-31](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/138238ee62b35a0616fc04eba49157e5f3d06c87) | [LobotomyCorporation/dsh-token-bar](https://github.com/LobotomyCorporation/dsh-token-bar) | Visualize token usage breakdown for completed turns |
 | [2026-12-30](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6260b1696212a9eb9b590fb6f2b929cb41ac1ff7) | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | Capture chats and recall memories with their source quotes through a configured QuoteMem service |
 | [2026-12-30](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/7a482473fea62e16099d36fd4edd3811aa7f9d30) | [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) | Check plugin state, toggle logs and startup changes offline |
 | [2026-12-29](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/2a8804558abadde87c122f74e070bcc390586fd5) | [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) | Analyze DSH task time, tokens, estimated costs and repeated operations offline |
-| [2026-12-28](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/e40ed36687203f7548fc4cc443abaa1e0b0d4e2a) | [home-i/dsh-window-size](https://github.com/home-i/dsh-window-size) | Remember, restore and adjust Windows desktop window size |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
