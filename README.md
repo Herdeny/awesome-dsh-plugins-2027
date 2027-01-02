@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2027-01-01](https://img.shields.io/badge/last--updated-2027--01--01-brightgreen.svg)
-![Projects: 382](https://img.shields.io/badge/projects-382-orange.svg)
+![Last updated: 2027-01-02](https://img.shields.io/badge/last--updated-2027--01--02-brightgreen.svg)
+![Projects: 383](https://img.shields.io/badge/projects-383-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **382 个项目**：主目录 350 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **383 个项目**：主目录 351 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -231,6 +231,7 @@
 - [sanqi-normal/dsh-webui-market-plugin](https://github.com/sanqi-normal/dsh-webui-market-plugin) - 面向 DSH Web UI 的插件市场入口 (⭐102) 🛡️QC:61 🟡 · `插件`
 - [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) - 将 Web 流式回复按段批量呈现，提供八种入场动画、平滑跟随和思考行摘要；设置保存在浏览器本地，可关闭恢复原生显示。1.6.8 声明适配 DSH 0.2.3-alpha.3，不支持脚本隔离，不额外调用模型 (⭐11) · `插件`
 - [stallenlu/dsh-sticky-notes](https://github.com/stallenlu/dsh-sticky-notes) - 浏览器本地便签，提供拖动悬浮面板和侧栏页面，支持 Markdown 预览与粘贴图片 (⭐1) · `插件`
+- [Stijnus/dsh-workspace-status](https://github.com/Stijnus/dsh-workspace-status) - 侧栏工作区状态徽标、待处理/运行中/最近完成分区、会话置顶及已读快捷操作；默认全会话通知（含标题和工作区，可关闭或限置顶），版本检查查询 npm；DSH >=0.4.0-rc.1 <0.5.0-0、Node ≥22.18 (⭐2) · `插件`
 - [superltmajor-pixel/dsh-minimal-ui](https://github.com/superltmajor-pixel/dsh-minimal-ui) - 收紧 DSH Web 的侧栏和对话排版，隐藏闲置控件，并在输入工具栏显示生成速度、缓存命中率和上下文占用 (⭐2) · `插件`
 - [Tasihi89/dsh-talk-map](https://github.com/Tasihi89/dsh-talk-map) - 可视化对话地图：会话以卡片呈现在白板上，拖拽排列、双击聊天、连线分叉注入上下文 (⭐80) · `插件`
 - [TLEWA/dsh-sidebar-organizer](https://github.com/TLEWA/dsh-sidebar-organizer) - 长按拖动排序或收纳七个界面区域的控件，支持导入导出布局及在桌面端和 Web 界面之间同步（DSH ≥ 0.2.1-rc.3） (⭐1) · `插件`
@@ -561,7 +562,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 350 个项目中，**82 个有历史评分记录（23.4%）**，268 个未标注评分；32 个生态资源不计入此覆盖率。
+主目录 351 个项目中，**82 个有历史评分记录（23.4%）**，269 个未标注评分；32 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

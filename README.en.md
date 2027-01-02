@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2027-01-01](https://img.shields.io/badge/last--updated-2027--01--01-brightgreen.svg)
-![Projects: 382](https://img.shields.io/badge/projects-382-orange.svg)
+![Last updated: 2027-01-02](https://img.shields.io/badge/last--updated-2027--01--02-brightgreen.svg)
+![Projects: 383](https://img.shields.io/badge/projects-383-orange.svg)
 
 <!-- catalog-summary:start -->
-**382 projects**: 350 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**383 projects**: 351 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -231,6 +231,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [sanqi-normal/dsh-webui-market-plugin](https://github.com/sanqi-normal/dsh-webui-market-plugin) - Plugin market entry for DSH Web UI (⭐102) 🛡️QC:61 🟡 · `Plugin`
 - [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) - Reveal Web streaming replies in paragraph batches with eight entrance animations, smooth follow and reasoning-line summaries. Browser-local settings; disable to restore native rendering. Version 1.6.8 declares DSH 0.2.3-alpha.3 support, excludes script isolation and makes no additional model calls (⭐11) · `Plugin`
 - [stallenlu/dsh-sticky-notes](https://github.com/stallenlu/dsh-sticky-notes) - Browser-local sticky notes in a draggable floating panel and a sidebar page, with Markdown preview and image pasting (⭐1) · `Plugin`
+- [Stijnus/dsh-workspace-status](https://github.com/Stijnus/dsh-workspace-status) - Sidebar workspace badges, waiting/active/recently-done rails, conversation pin and mark-read actions; notifications default to all sessions (include title and workspace, configurable to pinned or off), version check queries npm. DSH >=0.4.0-rc.1 <0.5.0-0, Node ≥22.18 (⭐2) · `Plugin`
 - [superltmajor-pixel/dsh-minimal-ui](https://github.com/superltmajor-pixel/dsh-minimal-ui) - Tighten the DSH Web sidebar and chat layout, hide idle controls, and show generation speed, cache hit rate and context usage in the composer toolbar (⭐2) · `Plugin`
 - [Tasihi89/dsh-talk-map](https://github.com/Tasihi89/dsh-talk-map) - Visual conversation map: sessions as cards on a whiteboard — drag to arrange, double-click to chat, draw an edge to fork with injected context (⭐80) · `Plugin`
 - [TLEWA/dsh-sidebar-organizer](https://github.com/TLEWA/dsh-sidebar-organizer) - Drag to reorder or tuck away controls across seven UI areas, with layout import/export and sync between desktop and Web (DSH ≥ 0.2.1-rc.3) (⭐1) · `Plugin`
@@ -561,7 +562,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 350 main-catalog projects, **82 have historical scores (23.4%)** and 268 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 351 main-catalog projects, **82 have historical scores (23.4%)** and 269 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
