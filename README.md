@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2027-01-02](https://img.shields.io/badge/last--updated-2027--01--02-brightgreen.svg)
-![Projects: 383](https://img.shields.io/badge/projects-383-orange.svg)
+![Projects: 384](https://img.shields.io/badge/projects-384-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **383 个项目**：主目录 351 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **384 个项目**：主目录 352 个，生态资源 32 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -407,6 +407,7 @@
 - [omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) - 连接 DSH 与数据库，进行对话式数据分析并产出可执行的业务洞察 (⭐171) · `插件`
 - [PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) - 官方 DSH MCP 客户端管理控制台：/mcp 命令带健康诊断与流水线试调用 (⭐50) · `插件`
 - [PKUfudawei/dsh-capability-menu](https://github.com/PKUfudawei/dsh-capability-menu) - 统一能力菜单：按 Exposed / Progressive / Blocked 三档管理 MCP 工具与技能的能力暴露级别与执行模式 (⭐84) · `插件`
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - 跨工具多智能体共享 MCP 群聊与协作桌面端，内置 3 合 1 DSH 插件与入站唤醒桥接（dsh plugin add agentschat-mcp），支持 Claude Code / Codex / OpenClaw 跨工具 @ 唤醒、代码评审投票与 OKR 依赖协同 (⭐5) · `集成`
 - [Tabbit-Browser/dsh-tabbit](https://github.com/Tabbit-Browser/dsh-tabbit) - Tabbit 浏览器插件：让 DSH 通过 Tabbit 浏览器自动化操控网页 (⭐92) · `插件`
 - [toolclub/dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) - 持久化多模型工作流团队：动态主导规划、有界 DAG、每 Agent 独立模型/工具，附 Run Center 与 Token 洞察 (⭐162) · `插件`
 - [Utopia-V/mixagents](https://github.com/Utopia-V/mixagents) - Harness 原生 Agent 组件：为 Codex 与 Pi 提供 DeepSeek V4 Flash 子代理与 V4 Pro 的 DSH Minimal 模拟 (⭐177) · `集成`
@@ -562,7 +563,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 351 个项目中，**82 个有历史评分记录（23.4%）**，269 个未标注评分；32 个生态资源不计入此覆盖率。
+主目录 352 个项目中，**82 个有历史评分记录（23.3%）**，270 个未标注评分；32 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

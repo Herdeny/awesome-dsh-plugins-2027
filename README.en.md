@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2027-01-02](https://img.shields.io/badge/last--updated-2027--01--02-brightgreen.svg)
-![Projects: 383](https://img.shields.io/badge/projects-383-orange.svg)
+![Projects: 384](https://img.shields.io/badge/projects-384-orange.svg)
 
 <!-- catalog-summary:start -->
-**383 projects**: 351 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**384 projects**: 352 in the main catalog and 32 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -407,6 +407,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) - Connect DSH to your database for conversational data analysis and actionable business insights (⭐171) · `Plugin`
 - [PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) - Management console for the official DSH MCP client: /mcp command with health diagnostics and pipeline trial calls (⭐50) · `Plugin`
 - [PKUfudawei/dsh-capability-menu](https://github.com/PKUfudawei/dsh-capability-menu) - Unified capability menu: manage the exposure level (context footprint) and execution mode of MCP tools & skills via Exposed / Progressive / Blocked tiers (⭐84) · `Plugin`
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP rooms and dual-node desktop hub with a 3-in-1 DeepSeek Harness plugin (`dsh plugin add agentschat-mcp` + inbound wake bridge) connecting DSH, Claude Code, Codex, and OpenClaw via @mention wakes, proposal votes, and OKRs (⭐5) · `Integration`
 - [Tabbit-Browser/dsh-tabbit](https://github.com/Tabbit-Browser/dsh-tabbit) - Tabbit Browser plugins for DeepSeek Harness: browser automation through Tabbit (⭐92) · `Plugin`
 - [toolclub/dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) - Persistent multi-model workflow teams for DSH: dynamic lead planning, bounded DAGs, per-agent models/tools, Run Center and token insights (⭐162) · `Plugin`
 - [Utopia-V/mixagents](https://github.com/Utopia-V/mixagents) - Harness-native agent components for Codex and Pi: a DeepSeek V4 Flash subagent and a DSH Minimal mimic for V4 Pro (⭐177) · `Integration`
@@ -562,7 +563,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 351 main-catalog projects, **82 have historical scores (23.4%)** and 269 have no score listed. The 32 ecosystem resources are outside this coverage figure.
+Of 352 main-catalog projects, **82 have historical scores (23.3%)** and 270 have no score listed. The 32 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
